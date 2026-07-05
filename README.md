@@ -1,40 +1,59 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&duration=3000&pause=1000&color=008080&random=false&width=435&lines=I+am+Nishmal+Vadakara+%F0%9F%91%8B;A+Mern+Stack+Developer)](https://git.io/typing-svg)
+# Muhammed Nishmal (Cipher Nichu) 🚀
 
-I'm a passionate MERN stack developer based in Selfstack Calicut. With a strong foundation in web development and problem-solving skills, I specialize in building robust and efficient backend systems, integrating APIs, and creating fully functional web applications. Let's dive into my world of coding and problem-solving!
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3500&pause=1000&color=a855f7&random=false&width=550&height=50&lines=I+am+Muhammed+Nishmal;MERN+Stack+Systems+Developer;AI+Automation+Engineer" alt="Typing SVG" />
+</p>
 
-## About Me 🧑‍💻
+I'm a passionate **MERN Stack & Systems Developer** based in Calicut, Kerala. I specialize in building robust, high-concurrency backend systems, scalable cloud architectures, and intelligent workflows (like custom AI agents and WhatsApp automation bots). 
 
-- 💼 MERN Stack Developer
-- 🏢 Selfstack, Calicut
-- 🌐 Portfolio: [[To Portfolio](https://its-me-nishmal.github.io/Its-me-nishmal/)]
-- 📧 Email: [[To mail](pnichu786@gmail.com)]
+---
 
-## Skills 🚀
+### 🧑‍💻 About Me
+* 💼 **Primary Role:** MERN Stack & Backend Systems Developer
+* 🏢 **Training / Association:** Selfstack, Calicut
+* 🌐 **Portfolio:** [nichu.dev](https://nichu.dev)
+* 📧 **Email:** [dev.nishmal@gmail.com](mailto:dev.nishmal@gmail.com)
+* 💼 **LinkedIn:** [muhammed-nishmalp](https://www.linkedin.com/in/muhammed-nishmalp/)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1000&pause=1000&color=008080&multiline=true&repeat=false&random=false&width=650&height=160&lines=-+Front-end+Development%3A+HTML%2C+CSS%2C+JavaScript;-+Back-end+Development%3A+Node.js%2C+Express.js;-+Database+Management%3A+MongoDB%2C+MySQL;-+API+Integrations%3A+RESTful+;-+Problem+Solving%3A+Algorithmic+thinking%2C+Data+Structures;-+Version+Control%3A+Git%2C+GitHub;-+Deployment%3A+Heroku%2C+Netlify%2C+Github)](https://git.io/typing-svg)
+---
 
-## GitHub Badges 🛡️
+### 🛡️ GitHub Stats & Activity
+<p align="left">
+  <a href="https://github.com/Its-me-nishmal">
+    <img src="https://komarev.com/ghpvc/?username=Its-me-nishmal&color=a855f7&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  </a>
+  <a href="https://github.com/Its-me-nishmal">
+    <img src="https://img.shields.io/github/followers/Its-me-nishmal?color=06b6d4&style=flat-square&label=Followers" alt="GitHub Followers" />
+  </a>
+</p>
 
-- Profile Views: ![Profile Views](https://komarev.com/ghpvc/?username=Its-me-nishmal)
-- GitHub Followers: ![GitHub Followers](https://img.shields.io/github/followers/Its-me-nishmal?style=social)
-- GitHub Stars: ![GitHub Stars](https://img.shields.io/github/stars/Its-me-nishmal?style=social)
+<p align="left">
+  <a href="https://github.com/Its-me-nishmal">
+    <img src="https://streak-stats.demolab.com?user=Its-me-nishmal&theme=tokyonight&hide_border=true&background=050714&ring=a855f7&fire=06b6d4&stroke=a855f7&currStreakNum=06b6d4&sideNums=06b6d4&dates=ffffff" alt="GitHub Streak" />
+  </a>
+</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Its-me-nishmal&theme=whatsapp-light2&hide_border=true&date_format=j%2Fn%5B%2FY%5D&mode=weekly&card_width=600&card_height=200&background=90%2C1F4037%2C99F2C8&ring=55EB97&fire=0BEB22&dates=C6FFB1&sideNums=55EB97&currStreakNum=55EB97&currStreakLabel=FFCE86&sideLabels=FFCE86)](https://git.io/streak-stats)
-## Projects 🛠️
+---
 
-Here are some of my notable projects:
+### 🚀 Technical Skills
+* **Frontend:** React, Next.js (App Router), TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
+* **Backend & API:** Node.js, Express.js, RESTful APIs, WebSocket, Python
+* **Databases:** MongoDB, MySQL, PostgreSQL
+* **Tools & DevOps:** Git, GitHub, Docker, AWS (Amazon Web Services), Vercel
+* **Specialties:** System design, high-concurrency services, WhatsApp API integration, Custom AI agents (LangChain, OpenAI)
 
-1. **College Management System** - A comprehensive CMS developed for educational institutions to manage student records, courses, and faculty.
+---
 
-2. **CodeWars API Date Fetching** - A JavaScript project that fetches data from the CodeWars API and displays user statistics and completed kata.
+### 🛠️ Notable Projects
+1. 🏫 **College Management System:** A comprehensive CMS designed for educational institutions to streamline student databases, course tracking, and faculty assignments.
+2. 🔗 **CodeWars API Data Fetching:** A high-performance web integration that fetches live stats, rank, and completed Katas directly from the CodeWars developer portal.
+3. 📍 **Pincode Finder:** An interactive, geolocation-aware web app allowing users to find accurate area details, post offices, and locations instantly by entering regional pincodes.
+4. 🌐 **Personal Portfolio (nichu.dev):** A dark-themed, interactive, premium 3D and animated developer portfolio built with Next.js 15, Tailwind CSS v4, Framer Motion, and live GitHub API integration.
 
-3. **Pincode Finder** - A web application that allows users to find location information based on pincode.
+---
 
-4. **Portfolio Website** - My personal portfolio website to showcase my work and skills. You can check it out [here](https://its-me-nishmal.github.io/Its-me-nishmal/).
-
-
-## Let's Connect 🌐
-
-I'm always open to exciting collaboration opportunities, problem-solving challenges, and connecting with fellow developers. Feel free to reach out via email at [pnichu786@gmail.com] or connect with me on [LinkedIn](#LinkedIn Profile).
-
-Looking forward to building amazing projects and solving problems together! 😄
+### 🤝 Let's Connect!
+I am always open to exciting collaborations, scaling project architectures, or freelance opportunities.
+* 📧 **Direct Mail:** [dev.nishmal@gmail.com](mailto:dev.nishmal@gmail.com)
+* 💼 **Professional Network:** [LinkedIn Profile](https://www.linkedin.com/in/muhammed-nishmalp/)
+* 🌐 **Live Website:** [nichu.dev](https://nichu.dev)
